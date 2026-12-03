@@ -32,7 +32,7 @@ export default function RootLayout({
       lang="en"
       className={`${plusJakarta.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-[#1B1E23]">
+      <body className="min-h-full flex flex-col bg-white text-[#122442]">
         <MotionConfig reducedMotion="user">
           <Navbar />
           <main className="flex-1">{children}</main>

@@ -19,18 +19,18 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative overflow-hidden border-t border-[#1B1E23]/10 bg-white">
+    <footer className="relative overflow-hidden border-t border-[#122442]/10 bg-[#F7FAFE]">
       <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand column */}
           <div className="lg:col-span-4">
             <Logo />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#5D6169]">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#4E5D75]">
               Empowering ambitious learners and teams with cohort-led courses,
               hands-on projects, and 24/7 mentor guidance.
             </p>
-            <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#FDF0C4]/80 px-3.5 py-1.5 text-xs font-semibold text-[#1B1E23]">
-              <span className="h-2 w-2 rounded-full bg-[#1B1E23]" />
+            <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-[#0066CC]/15 bg-[#E8F2FC] px-3.5 py-1.5 text-xs font-semibold text-[#122442]">
+              <span className="h-2 w-2 rounded-full bg-[#F66A06]" />
               29,500+ active learners worldwide
             </div>
           </div>
@@ -38,22 +38,22 @@ export function Footer() {
           {/* Navigation columns */}
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-4">
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#1B1E23]">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#122442]">
                 Platform
               </h4>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#5D6169]">
+              <ul className="mt-4 space-y-2.5 text-sm text-[#4E5D75]">
                 <li>
-                  <Link href="/courses" className="hover:text-[#1B1E23] transition">
+                  <Link href="/courses" className="hover:text-[#0066CC] transition">
                     All Courses
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog" className="hover:text-[#1B1E23] transition">
+                  <Link href="/blog" className="hover:text-[#0066CC] transition">
                     Editorial Blog
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about" className="hover:text-[#1B1E23] transition">
+                  <Link href="/about" className="hover:text-[#0066CC] transition">
                     About Us
                   </Link>
                 </li>
@@ -61,14 +61,14 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#1B1E23]">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#122442]">
                 Tracks
               </h4>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#5D6169]">
+              <ul className="mt-4 space-y-2.5 text-sm text-[#4E5D75]">
                 <li>
                   <Link
                     href="/courses?category=Development"
-                    className="hover:text-[#1B1E23] transition"
+                    className="hover:text-[#0066CC] transition"
                   >
                     Development
                   </Link>
@@ -76,7 +76,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="/courses?category=UI%2FUX+Design"
-                    className="hover:text-[#1B1E23] transition"
+                    className="hover:text-[#0066CC] transition"
                   >
                     UI/UX Design
                   </Link>
@@ -84,7 +84,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="/courses?category=Data+%26+AI"
-                    className="hover:text-[#1B1E23] transition"
+                    className="hover:text-[#0066CC] transition"
                   >
                     Data &amp; AI
                   </Link>
@@ -93,22 +93,22 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#1B1E23]">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#122442]">
                 Account
               </h4>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#5D6169]">
+              <ul className="mt-4 space-y-2.5 text-sm text-[#4E5D75]">
                 <li>
-                  <Link href="/login" className="hover:text-[#1B1E23] transition">
+                  <Link href="/login" className="hover:text-[#0066CC] transition">
                     Student Login
                   </Link>
                 </li>
                 <li>
-                  <Link href="/register" className="hover:text-[#1B1E23] transition">
+                  <Link href="/register" className="hover:text-[#0066CC] transition">
                     Create Account
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about#mentors" className="hover:text-[#1B1E23] transition">
+                  <Link href="/about#mentors" className="hover:text-[#0066CC] transition">
                     Meet Mentors
                   </Link>
                 </li>
@@ -118,10 +118,10 @@ export function Footer() {
 
           {/* Newsletter column */}
           <div className="lg:col-span-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1B1E23]">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#122442]">
               Weekly Study Digest
             </h4>
-            <p className="mt-3 text-sm leading-relaxed text-[#5D6169]">
+            <p className="mt-3 text-sm leading-relaxed text-[#4E5D75]">
               New cohort dates, free workshops, and design &amp; engineering essays
               delivered every Tuesday.
             </p>
@@ -135,12 +135,12 @@ export function Footer() {
                   if (subscribed) setSubscribed(false);
                 }}
                 placeholder="you@domain.com"
-                className="w-full rounded-lg border border-[#1B1E23]/20 bg-[#FFFDF7] px-3.5 py-2.5 text-sm text-[#1B1E23] placeholder:text-[#8E929B] focus:border-[#1B1E23] focus:outline-none"
+                className="w-full rounded-lg border border-[#122442]/18 bg-white px-3.5 py-2.5 text-sm text-[#122442] placeholder:text-[#7E8CA3] focus:border-[#0066CC] focus:outline-none focus:ring-2 focus:ring-[#0066CC]/15"
               />
               <motion.button
                 whileTap={{ scale: 0.96 }}
                 type="submit"
-                className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#1B1E23] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#2F343D]"
+                className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#0066CC] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0052A8]"
               >
                 {subscribed ? (
                   <>
@@ -156,20 +156,20 @@ export function Footer() {
               </motion.button>
             </form>
             {subscribed && (
-              <p className="mt-2 text-xs font-medium text-[#1B1E23]">
+              <p className="mt-2 text-xs font-medium text-[#0066CC]">
                 Thanks for subscribing! Check your inbox for this week&apos;s edition.
               </p>
             )}
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#1B1E23]/10 pt-8 text-xs text-[#6D717A] sm:flex-row sm:items-center">
+        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#122442]/10 pt-8 text-xs text-[#5B6B84] sm:flex-row sm:items-center">
           <p>© 2026 EduEncrafters Education Inc. All rights reserved.</p>
           <div className="flex gap-6 pr-16">
-            <Link href="/about" className="hover:text-[#1B1E23] transition">
+            <Link href="/about" className="hover:text-[#0066CC] transition">
               Privacy Policy
             </Link>
-            <Link href="/about" className="hover:text-[#1B1E23] transition">
+            <Link href="/about" className="hover:text-[#0066CC] transition">
               Terms of Service
             </Link>
           </div>

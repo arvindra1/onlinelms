@@ -62,7 +62,7 @@ export function VideoPreviewModal({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#1B1E23]/55 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#122442]/55 p-4 backdrop-blur-sm"
           onClick={onClose}
         >
           <motion.div
@@ -71,19 +71,19 @@ export function VideoPreviewModal({
             exit={{ opacity: 0, scale: 0.95, y: 14 }}
             transition={{ duration: 0.32, ease: EASE_SMOOTH }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-[#1B1E23]/10 bg-white shadow-2xl"
+            className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-[#122442]/10 bg-white shadow-2xl"
           >
             {/* Header bar */}
-            <div className="flex items-center justify-between border-b border-[#1B1E23]/10 bg-[#FDF0C4]/65 px-6 py-4">
+            <div className="flex items-center justify-between border-b border-[#122442]/10 bg-[#EEF5FD] px-6 py-4">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1B1E23] text-white">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0066CC] text-white">
                   <Play className="h-3.5 w-3.5 fill-current ml-0.5" />
                 </span>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#5D6169]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#4E5D75]">
                     Platform Tour
                   </p>
-                  <h3 className="text-base font-bold text-[#1B1E23]">
+                  <h3 className="text-base font-bold text-[#122442]">
                     Inside the EduEncrafters Learning Studio
                   </h3>
                 </div>
@@ -91,7 +91,7 @@ export function VideoPreviewModal({
               <button
                 type="button"
                 onClick={onClose}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#1B1E23]/15 bg-white/80 text-[#1B1E23] transition hover:bg-[#1B1E23] hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#122442]/15 bg-white/90 text-[#122442] transition hover:bg-[#122442] hover:text-white"
                 aria-label="Close preview"
               >
                 <X className="h-4 w-4" />
@@ -100,10 +100,10 @@ export function VideoPreviewModal({
 
             {/* Simulated interactive player screen */}
             <div className="p-6">
-              <div className="relative overflow-hidden rounded-2xl bg-[#1B1E23] p-6 text-white">
-                <div className="flex items-center justify-between text-xs text-white/60">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[#FDF0C4]">
-                    <Sparkles className="h-3.5 w-3.5" />
+              <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#122442] to-[#0E3166] p-6 text-white">
+                <div className="flex items-center justify-between text-xs text-white/70">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[#93C5FD]">
+                    <Sparkles className="h-3.5 w-3.5 text-[#F66A06]" />
                     Interactive Preview
                   </span>
                   <span className="font-mono">{activeChapter.duration}</span>
@@ -121,16 +121,16 @@ export function VideoPreviewModal({
                     <h4 className="text-xl font-bold text-white">
                       {activeChapter.title}
                     </h4>
-                    <p className="mt-2 text-sm leading-relaxed text-white/75">
+                    <p className="mt-2 text-sm leading-relaxed text-white/80">
                       {activeChapter.summary}
                     </p>
                     <ul className="mt-4 space-y-2">
                       {activeChapter.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-center gap-2 text-sm text-[#FDF0C4]"
+                          className="flex items-center gap-2 text-sm text-[#E0EEFF]"
                         >
-                          <CheckCircle2 className="h-4 w-4 shrink-0" />
+                          <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F66A06]" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -145,7 +145,7 @@ export function VideoPreviewModal({
                     initial={{ width: "0%" }}
                     animate={{ width: "100%" }}
                     transition={{ duration: 6, ease: "linear" }}
-                    className="h-full rounded-full bg-[#FDF0C4]"
+                    className="h-full rounded-full bg-gradient-to-r from-[#3B95F7] to-[#F66A06]"
                   />
                 </div>
               </div>
@@ -160,11 +160,11 @@ export function VideoPreviewModal({
                       type="button"
                       onClick={() => setActiveChapter(chapter)}
                       className={`rounded-xl border p-3 text-left transition ${selected
-                        ? "border-[#1B1E23] bg-[#FDF0C4]/70 text-[#1B1E23]"
-                        : "border-[#1B1E23]/10 bg-white text-[#5D6169] hover:border-[#1B1E23]/30"
+                        ? "border-[#0066CC] bg-[#E8F2FC] text-[#122442]"
+                        : "border-[#122442]/10 bg-white text-[#4E5D75] hover:border-[#0066CC]/40"
                         }`}
                     >
-                      <div className="text-xs font-bold text-[#1B1E23] line-clamp-1">
+                      <div className="text-xs font-bold text-[#122442] line-clamp-1">
                         {chapter.title}
                       </div>
                       <div className="mt-1 font-mono text-[11px] opacity-75">
@@ -175,14 +175,14 @@ export function VideoPreviewModal({
                 })}
               </div>
 
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#1B1E23]/10 pt-4">
-                <p className="text-xs text-[#5D6169]">
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#122442]/10 pt-4">
+                <p className="text-xs text-[#4E5D75]">
                   Start any course free with 2 preview lessons included.
                 </p>
                 <Link
                   href="/courses"
                   onClick={onClose}
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#1B1E23] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#2F343D]"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#0066CC] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0052A8]"
                 >
                   Explore All Courses
                   <ArrowRight className="h-4 w-4" />

@@ -33,10 +33,10 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "border-b border-[#1B1E23]/8 bg-white/88 backdrop-blur-md shadow-[0_6px_24px_rgba(27,30,35,0.05)]"
+          ? "border-b border-[#122442]/8 bg-white/92 backdrop-blur-md shadow-[0_6px_24px_rgba(18,36,66,0.06)]"
           : isHome
             ? "bg-transparent"
-            : "bg-[#FDF0C4]/85 backdrop-blur-md border-b border-[#1B1E23]/8"
+            : "border-b border-[#122442]/8 bg-[#EEF5FD]/90 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6 lg:px-8">
@@ -55,8 +55,8 @@ export function Navbar() {
                   href={item.href}
                   className={`relative py-1.5 text-[14.5px] font-medium transition-colors ${
                     active
-                      ? "text-[#1B1E23] font-semibold"
-                      : "text-[#3D4149] hover:text-[#1B1E23]"
+                      ? "font-semibold text-[#0066CC]"
+                      : "text-[#3E4F69] hover:text-[#0066CC]"
                   }`}
                 >
                   {item.label}
@@ -64,7 +64,7 @@ export function Navbar() {
                     <motion.span
                       layoutId="nav-active-underline"
                       transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                      className="absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full bg-[#1B1E23]"
+                      className="absolute inset-x-0 -bottom-0.5 h-[2.5px] rounded-full bg-gradient-to-r from-[#0066CC] to-[#F66A06]"
                     />
                   )}
                 </Link>
@@ -79,8 +79,8 @@ export function Navbar() {
             href="/register"
             className={`text-[14.5px] font-medium transition-colors ${
               pathname === "/register"
-                ? "text-[#1B1E23] font-semibold underline underline-offset-4"
-                : "text-[#3D4149] hover:text-[#1B1E23]"
+                ? "font-semibold text-[#0066CC] underline underline-offset-4"
+                : "text-[#3E4F69] hover:text-[#0066CC]"
             }`}
           >
             Register
@@ -88,7 +88,7 @@ export function Navbar() {
 
           <Link
             href="/login"
-            className="inline-flex items-center gap-2 rounded-lg border border-[#1B1E23]/55 bg-white/40 px-4 py-2 text-[14px] font-semibold text-[#1B1E23] transition-all duration-200 hover:border-[#1B1E23] hover:bg-[#1B1E23] hover:text-white active:scale-[0.98]"
+            className="inline-flex items-center gap-2 rounded-lg border border-[#0066CC]/35 bg-white/80 px-4 py-2 text-[14px] font-semibold text-[#0066CC] shadow-xs transition-all duration-200 hover:border-[#0066CC] hover:bg-[#0066CC] hover:text-white active:scale-[0.98]"
           >
             <LogIn className="h-4 w-4" />
             <span>Login</span>
@@ -99,7 +99,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setOpenForPath(mobileOpen ? null : pathname)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#1B1E23]/20 bg-white/70 text-[#1B1E23] md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#122442]/15 bg-white/80 text-[#122442] md:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={mobileOpen}
         >
@@ -115,7 +115,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: EASE_SMOOTH }}
-            className="overflow-hidden border-t border-[#1B1E23]/10 bg-white/95 backdrop-blur-md md:hidden"
+            className="overflow-hidden border-t border-[#122442]/10 bg-white/95 backdrop-blur-md md:hidden"
           >
             <div className="space-y-1 px-6 py-5">
               {NAV_LINKS.map((item) => {
@@ -126,8 +126,8 @@ export function Navbar() {
                     href={item.href}
                     className={`block rounded-lg px-3 py-2.5 text-base font-medium transition ${
                       active
-                        ? "bg-[#FDF0C4] font-semibold text-[#1B1E23]"
-                        : "text-[#3D4149] hover:bg-[#FDF0C4]/45 hover:text-[#1B1E23]"
+                        ? "bg-[#E8F2FC] font-semibold text-[#0066CC]"
+                        : "text-[#3E4F69] hover:bg-[#EEF5FD] hover:text-[#122442]"
                     }`}
                   >
                     {item.label}
@@ -135,16 +135,16 @@ export function Navbar() {
                 );
               })}
 
-              <div className="mt-4 flex items-center gap-3 border-t border-[#1B1E23]/10 pt-4">
+              <div className="mt-4 flex items-center gap-3 border-t border-[#122442]/10 pt-4">
                 <Link
                   href="/register"
-                  className="flex-1 rounded-lg border border-[#1B1E23]/20 py-2.5 text-center text-sm font-semibold text-[#1B1E23] hover:bg-[#FDF0C4]/50"
+                  className="flex-1 rounded-lg border border-[#122442]/20 py-2.5 text-center text-sm font-semibold text-[#122442] hover:bg-[#EEF5FD]"
                 >
                   Register
                 </Link>
                 <Link
                   href="/login"
-                  className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#1B1E23] py-2.5 text-sm font-semibold text-white"
+                  className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#0066CC] py-2.5 text-sm font-semibold text-white hover:bg-[#0052A8]"
                 >
                   <LogIn className="h-4 w-4" />
                   <span>Login</span>

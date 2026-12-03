@@ -172,7 +172,7 @@ export function DotGrid({
       {Array.from({ length: cols * rows }).map((_, i) => (
         <span
           key={i}
-          className="h-1.5 w-1.5 rounded-full bg-[#DFC782]/80"
+          className="h-1.5 w-1.5 rounded-full bg-[#8AB6E6]/75"
         />
       ))}
     </div>
@@ -185,7 +185,7 @@ export function TopLeftCornerBlob({ className = "" }: { className?: string }) {
       initial={{ scale: 0.85, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       transition={{ duration: 0.7, ease: EASE_SMOOTH }}
-      className={`pointer-events-none absolute -top-6 -left-6 z-10 h-28 w-28 sm:h-36 sm:w-36 rounded-br-[88px] bg-[#1B1E23] ${className}`}
+      className={`pointer-events-none absolute -top-6 -left-6 z-10 h-28 w-28 sm:h-36 sm:w-36 rounded-br-[88px] bg-gradient-to-br from-[#122442] to-[#0052A8] ${className}`}
       aria-hidden="true"
     />
   );
@@ -198,7 +198,7 @@ export function BottomRightCornerBlob({ className = "" }: { className?: string }
       whileInView={{ scale: 1, opacity: 1 }}
       viewport={{ once: true }}
       transition={{ duration: 0.7, ease: EASE_SMOOTH }}
-      className={`pointer-events-none absolute -bottom-8 -right-8 z-10 h-28 w-32 sm:h-36 sm:w-40 rounded-tl-[96px] bg-[#1B1E23] ${className}`}
+      className={`pointer-events-none absolute -bottom-8 -right-8 z-10 h-28 w-32 sm:h-36 sm:w-40 rounded-tl-[96px] bg-gradient-to-tl from-[#122442] to-[#0052A8] ${className}`}
       aria-hidden="true"
     />
   );
@@ -215,16 +215,23 @@ export function BrushSplash({ className = "" }: { className?: string }) {
     >
       <path
         d="M170 42C225 25 288 45 312 88C335 129 298 158 338 196C378 234 395 292 355 344C315 396 248 418 184 405C120 392 78 340 62 276C46 212 90 174 88 122C86 70 115 59 170 42Z"
-        fill="#EEDBA0"
-        fillOpacity="0.65"
+        fill="#CFE3FA"
+        fillOpacity="0.72"
       />
       <path
         d="M110 82L290 62L135 135L328 115L105 205L345 188L125 275L322 260L155 352L275 342"
-        stroke="#E4CC85"
+        stroke="#9FC6F3"
         strokeWidth="22"
         strokeLinecap="round"
         strokeLinejoin="round"
-        strokeOpacity="0.45"
+        strokeOpacity="0.48"
+      />
+      <path
+        d="M72 280C115 348 255 392 346 290"
+        stroke="#F66A06"
+        strokeWidth="8"
+        strokeLinecap="round"
+        strokeOpacity="0.28"
       />
     </svg>
   );

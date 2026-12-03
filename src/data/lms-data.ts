@@ -71,10 +71,10 @@ export const HERO_STATS = [
 ];
 
 export const STUDENT_AVATARS = [
-  { initials: "AM", name: "Aarav Mehta", bg: "#E7C582" },
-  { initials: "SL", name: "Sophia Lin", bg: "#1B1E23", lightText: true },
-  { initials: "DK", name: "Daniel Kim", bg: "#C8D6B9" },
-  { initials: "PR", name: "Priya Rao", bg: "#DFB8A6" },
+  { initials: "AM", name: "Aarav Mehta", bg: "#0066CC", lightText: true },
+  { initials: "SL", name: "Sophia Lin", bg: "#122442", lightText: true },
+  { initials: "DK", name: "Daniel Kim", bg: "#F66A06", lightText: true },
+  { initials: "PR", name: "Priya Rao", bg: "#D9E9FB" },
 ];
 
 export const COURSES: Course[] = [
@@ -92,7 +92,7 @@ export const COURSES: Course[] = [
     price: 89,
     originalPrice: 149,
     badge: "Bestseller",
-    accentBg: "#FDF0C4",
+    accentBg: "#E6F1FC",
     instructor: {
       name: "Elena Vance",
       role: "Principal Frontend Architect",
@@ -159,7 +159,7 @@ export const COURSES: Course[] = [
     price: 74,
     originalPrice: 129,
     badge: "Top Rated",
-    accentBg: "#F4E8C1",
+    accentBg: "#FFF1E6",
     instructor: {
       name: "Marcus Thorne",
       role: "Head of Product Design",
@@ -215,7 +215,7 @@ export const COURSES: Course[] = [
     price: 109,
     originalPrice: 179,
     badge: "New Cohort",
-    accentBg: "#EFE4BE",
+    accentBg: "#E8EFFD",
     instructor: {
       name: "Dr. Priya Nair",
       role: "Applied AI Lead",
@@ -270,7 +270,7 @@ export const COURSES: Course[] = [
     lessonsCount: 40,
     price: 69,
     originalPrice: 119,
-    accentBg: "#FAF0CA",
+    accentBg: "#E5F5FA",
     instructor: {
       name: "Julian Brooks",
       role: "VP of Product Strategy",
@@ -324,7 +324,7 @@ export const COURSES: Course[] = [
     lessonsCount: 54,
     price: 84,
     originalPrice: 139,
-    accentBg: "#F7E9BC",
+    accentBg: "#EEF2FB",
     instructor: {
       name: "Kenji Takahashi",
       role: "Staff Infrastructure Engineer",
@@ -378,7 +378,7 @@ export const COURSES: Course[] = [
     lessonsCount: 38,
     price: 64,
     originalPrice: 109,
-    accentBg: "#F9EDBE",
+    accentBg: "#FFF3EB",
     instructor: {
       name: "Elena Vance",
       role: "Principal Frontend Architect",
@@ -433,7 +433,7 @@ export const COURSES: Course[] = [
     price: 59,
     originalPrice: 99,
     badge: "Staff Pick",
-    accentBg: "#FDF0C4",
+    accentBg: "#EAF3FD",
     instructor: {
       name: "Marcus Thorne",
       role: "Head of Product Design",
@@ -487,7 +487,7 @@ export const COURSES: Course[] = [
     lessonsCount: 50,
     price: 72,
     originalPrice: 125,
-    accentBg: "#F3E6BE",
+    accentBg: "#EDF4FB",
     instructor: {
       name: "Dr. Priya Nair",
       role: "Applied AI Lead",
@@ -539,7 +539,7 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: "November 18, 2026",
     readTime: "6 min read",
     featured: true,
-    coverBg: "#FDF0C4",
+    coverBg: "#E6F1FC",
     author: {
       name: "Amara Okafor",
       role: "Director of Curriculum",
@@ -581,7 +581,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Product Design",
     publishedAt: "November 09, 2026",
     readTime: "5 min read",
-    coverBg: "#F7E9BC",
+    coverBg: "#FFF1E6",
     author: {
       name: "Marcus Thorne",
       role: "Head of Product Design",
@@ -615,7 +615,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Engineering",
     publishedAt: "October 28, 2026",
     readTime: "7 min read",
-    coverBg: "#F3E4B5",
+    coverBg: "#E8EFFD",
     author: {
       name: "Elena Vance",
       role: "Principal Frontend Architect",
@@ -649,7 +649,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Career Growth",
     publishedAt: "October 14, 2026",
     readTime: "5 min read",
-    coverBg: "#FAF0CA",
+    coverBg: "#E5F5FA",
     author: {
       name: "Julian Brooks",
       role: "VP of Product Strategy",
@@ -683,7 +683,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Learning Science",
     publishedAt: "September 30, 2026",
     readTime: "8 min read",
-    coverBg: "#EFE4BE",
+    coverBg: "#FFF3EB",
     author: {
       name: "Dr. Priya Nair",
       role: "Applied AI Lead",
@@ -710,7 +710,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Product Design",
     publishedAt: "September 12, 2026",
     readTime: "4 min read",
-    coverBg: "#FDF0C4",
+    coverBg: "#EAF3FD",
     author: {
       name: "Marcus Thorne",
       role: "Head of Product Design",
@@ -764,27 +764,27 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: "Co-Founder & Chief Learning Officer",
     bio: "Previously built university-scale digital curricula across 40+ countries. Obsessed with joyful, outcome-driven education.",
     initials: "AO",
-    accentBg: "#FDF0C4",
+    accentBg: "#E6F1FC",
   },
   {
     name: "Elena Vance",
     role: "VP of Engineering & Lead Instructor",
     bio: "Staff frontend architect specializing in React, Next.js performance, and accessible interactive design systems.",
     initials: "EV",
-    accentBg: "#F3E4B5",
+    accentBg: "#FFF1E6",
   },
   {
     name: "Marcus Thorne",
     role: "Head of Product Design",
     bio: "Shapes EduEncrafters's warm editorial interface and teaches product design systems to thousands of rising designers.",
     initials: "MT",
-    accentBg: "#FAF0CA",
+    accentBg: "#E8EFFD",
   },
   {
     name: "Dr. Priya Nair",
     role: "Director of Applied AI Curriculum",
     bio: "Researches Socratic AI tutoring and leads hands-on courses in retrieval systems and production ML evaluation.",
     initials: "PN",
-    accentBg: "#EFE4BE",
+    accentBg: "#E5F5FA",
   },
 ];

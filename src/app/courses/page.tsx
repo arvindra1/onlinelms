@@ -12,7 +12,7 @@ export default function CoursesPage() {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-6xl px-6 pt-36 pb-20 text-sm text-[#5D6169]">
+        <div className="mx-auto max-w-6xl px-6 pt-36 pb-20 text-sm text-[#4E5D75]">
           Loading course catalog...
         </div>
       }

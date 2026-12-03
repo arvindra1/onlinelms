@@ -54,9 +54,9 @@ export function CoursesCatalogClient() {
   return (
     <div className="bg-white">
       {/* Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#FDF0C4] via-[#FEF4D0] to-[#FCECB8] pt-32 pb-16">
-        <TopLeftCornerBlob className="opacity-90" />
-        <DotGrid className="absolute right-8 top-24 opacity-70" cols={4} rows={4} />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#EAF3FD] via-[#F4F8FF] to-[#DFECFC] pt-32 pb-16">
+        <TopLeftCornerBlob className="opacity-95" />
+        <DotGrid className="absolute right-8 top-24 opacity-75" cols={4} rows={4} />
 
         <div className="relative mx-auto max-w-6xl px-6 lg:px-8">
           <motion.div
@@ -65,13 +65,13 @@ export function CoursesCatalogClient() {
             transition={{ duration: 0.55, ease: EASE_SMOOTH }}
             className="max-w-2xl"
           >
-            <span className="inline-flex items-center rounded-full bg-white/80 px-3.5 py-1 text-xs font-bold text-[#1B1E23]">
+            <span className="inline-flex items-center rounded-full border border-[#0066CC]/15 bg-white/90 px-3.5 py-1 text-xs font-bold text-[#0066CC]">
               218+ Curated Modules • Cohort &amp; Self-Paced
             </span>
-            <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1B1E23] sm:text-5xl">
+            <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#122442] sm:text-5xl">
               Explore Our Courses
             </h1>
-            <p className="mt-3 text-base leading-relaxed text-[#5D6169]">
+            <p className="mt-3 text-base leading-relaxed text-[#4E5D75]">
               Build practical mastery across engineering, product design,
               applied AI, and growth leadership—with live mentor support.
             </p>
@@ -82,22 +82,22 @@ export function CoursesCatalogClient() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.1, ease: EASE_SMOOTH }}
-            className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#1B1E23]/10 bg-white/90 p-4 shadow-[0_14px_38px_rgba(27,30,35,0.07)] backdrop-blur-md lg:flex-row lg:items-center"
+            className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#122442]/10 bg-white/95 p-4 shadow-[0_14px_38px_rgba(18,36,66,0.08)] backdrop-blur-md lg:flex-row lg:items-center"
           >
             <div className="relative flex-1">
-              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6D717A]" />
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5B6B84]" />
               <input
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search courses, skills, or instructors..."
-                className="w-full rounded-xl border border-[#1B1E23]/12 bg-[#FFFDF7] py-2.5 pl-10 pr-9 text-sm text-[#1B1E23] placeholder:text-[#8E929B] focus:border-[#1B1E23] focus:outline-none"
+                className="w-full rounded-xl border border-[#122442]/15 bg-[#F7FAFE] py-2.5 pl-10 pr-9 text-sm text-[#122442] placeholder:text-[#7E8CA3] focus:border-[#0066CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0066CC]/15"
               />
               {query && (
                 <button
                   type="button"
                   onClick={() => setQuery("")}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#6D717A] hover:text-[#1B1E23]"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#5B6B84] hover:text-[#122442]"
                   aria-label="Clear search"
                 >
                   <X className="h-4 w-4" />
@@ -106,13 +106,13 @@ export function CoursesCatalogClient() {
             </div>
 
             <div className="flex flex-wrap items-center gap-3">
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#5D6169]">
-                <SlidersHorizontal className="h-4 w-4 text-[#1B1E23]" />
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#4E5D75]">
+                <SlidersHorizontal className="h-4 w-4 text-[#0066CC]" />
                 <span>Level:</span>
                 <select
                   value={level}
                   onChange={(e) => setLevel(e.target.value)}
-                  className="rounded-lg border border-[#1B1E23]/15 bg-white px-3 py-2 text-xs font-semibold text-[#1B1E23] focus:border-[#1B1E23] focus:outline-none"
+                  className="rounded-lg border border-[#122442]/15 bg-white px-3 py-2 text-xs font-semibold text-[#122442] focus:border-[#0066CC] focus:outline-none"
                 >
                   {LEVELS.map((lvl) => (
                     <option key={lvl} value={lvl}>
@@ -128,7 +128,7 @@ export function CoursesCatalogClient() {
                   setSortBy(e.target.value as "popular" | "rating" | "price-asc")
                 }
                 aria-label="Sort courses"
-                className="rounded-lg border border-[#1B1E23]/15 bg-white px-3 py-2 text-xs font-semibold text-[#1B1E23] focus:border-[#1B1E23] focus:outline-none"
+                className="rounded-lg border border-[#122442]/15 bg-white px-3 py-2 text-xs font-semibold text-[#122442] focus:border-[#0066CC] focus:outline-none"
               >
                 <option value="popular">Most Popular</option>
                 <option value="rating">Highest Rated</option>
@@ -153,14 +153,14 @@ export function CoursesCatalogClient() {
                   className={`relative rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                     active
                       ? "text-white"
-                      : "bg-[#FDF0C4]/45 text-[#1B1E23] hover:bg-[#FDF0C4]"
+                      : "bg-[#E8F2FC] text-[#122442] hover:bg-[#D9E9FB]"
                   }`}
                 >
                   {active && (
                     <motion.span
                       layoutId="courses-page-cat"
                       transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                      className="absolute inset-0 rounded-full bg-[#1B1E23]"
+                      className="absolute inset-0 rounded-full bg-[#0066CC]"
                     />
                   )}
                   <span className="relative z-10">{cat}</span>
@@ -169,17 +169,17 @@ export function CoursesCatalogClient() {
             })}
           </div>
 
-          <p className="text-xs font-semibold text-[#5D6169]">
+          <p className="text-xs font-semibold text-[#4E5D75]">
             Showing {filtered.length} of {COURSES.length} courses
           </p>
         </div>
 
         {filtered.length === 0 ? (
-          <div className="mt-14 rounded-2xl border border-[#1B1E23]/10 bg-[#FFFDF7] p-12 text-center">
-            <h3 className="text-lg font-bold text-[#1B1E23]">
+          <div className="mt-14 rounded-2xl border border-[#122442]/10 bg-[#F7FAFE] p-12 text-center">
+            <h3 className="text-lg font-bold text-[#122442]">
               No matching courses found
             </h3>
-            <p className="mt-2 text-sm text-[#5D6169]">
+            <p className="mt-2 text-sm text-[#4E5D75]">
               Try clearing your search filter or switching back to all categories.
             </p>
             <button
@@ -189,7 +189,7 @@ export function CoursesCatalogClient() {
                 setLevel("All Levels");
                 setQuery("");
               }}
-              className="mt-5 rounded-lg bg-[#1B1E23] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#2F343D]"
+              className="mt-5 rounded-lg bg-[#0066CC] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#0052A8]"
             >
               Reset Filters
             </button>
