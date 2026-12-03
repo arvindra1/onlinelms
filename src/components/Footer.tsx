@@ -164,7 +164,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#1B1E23]/10 pt-8 text-xs text-[#6D717A] sm:flex-row sm:items-center">
-          <p>© 2026 OnlineLMS Education Inc. All rights reserved.</p>
+          <p>© 2026 EduEncrafters Education Inc. All rights reserved.</p>
           <div className="flex gap-6 pr-16">
             <Link href="/about" className="hover:text-[#1B1E23] transition">
               Privacy Policy

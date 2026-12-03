@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { CoursesCatalogClient } from "@/components/CoursesCatalogClient";
 
 export const metadata: Metadata = {
-  title: "Courses — CloudLMS",
+  title: "Courses — EduEncrafters",
   description:
-    "Browse CloudLMS cohort-led and self-paced courses across Full-Stack Development, UI/UX Design, Data & AI, Business, and Cloud.",
+    "Browse EduEncrafters cohort-led and self-paced courses across Full-Stack Development, UI/UX Design, Data & AI, Business, and Cloud.",
 };
 
 export default function CoursesPage() {

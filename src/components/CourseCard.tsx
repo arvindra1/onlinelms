@@ -99,9 +99,9 @@ export function CourseCard({
                 {course.instructor.name}
               </div>
               <div className="text-[11px] text-[#6D717A]">
-                ${course.price}{" "}
+                ₹{course.price}{" "}
                 <span className="line-through opacity-60">
-                  ${course.originalPrice}
+                  ₹{course.originalPrice}
                 </span>
               </div>
             </div>

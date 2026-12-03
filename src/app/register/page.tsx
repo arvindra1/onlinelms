@@ -117,7 +117,7 @@ export default function RegisterPage() {
             ) : (
               <>
                 <h2 className="text-2xl font-extrabold text-[#1B1E23]">
-                  Create your CloudLMS account
+                  Create your EduEncrafters account
                 </h2>
                 <p className="mt-1 text-sm text-[#5D6169]">
                   Select how you plan to use the platform.
@@ -217,10 +217,10 @@ export default function RegisterPage() {
                           <div
                             key={step}
                             className={`h-1.5 flex-1 rounded-full transition-colors ${strengthScore >= step
-                                ? strengthScore === 3
-                                  ? "bg-emerald-600"
-                                  : "bg-[#1B1E23]"
-                                : "bg-[#1B1E23]/12"
+                              ? strengthScore === 3
+                                ? "bg-emerald-600"
+                                : "bg-[#1B1E23]"
+                              : "bg-[#1B1E23]/12"
                               }`}
                           />
                         ))}

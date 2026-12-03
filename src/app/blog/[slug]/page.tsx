@@ -14,9 +14,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = BLOG_POSTS.find((p) => p.slug === slug);
-  if (!post) return { title: "Article Not Found — CloudLMS" };
+  if (!post) return { title: "Article Not Found — EduEncrafters" };
   return {
-    title: `${post.title} — CloudLMS Blog`,
+    title: `${post.title} — EduEncrafters Blog`,
     description: post.excerpt,
   };
 }

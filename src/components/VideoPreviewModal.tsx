@@ -84,7 +84,7 @@ export function VideoPreviewModal({
                     Platform Tour
                   </p>
                   <h3 className="text-base font-bold text-[#1B1E23]">
-                    Inside the CloudLMS Learning Studio
+                    Inside the EduEncrafters Learning Studio
                   </h3>
                 </div>
               </div>
@@ -160,8 +160,8 @@ export function VideoPreviewModal({
                       type="button"
                       onClick={() => setActiveChapter(chapter)}
                       className={`rounded-xl border p-3 text-left transition ${selected
-                          ? "border-[#1B1E23] bg-[#FDF0C4]/70 text-[#1B1E23]"
-                          : "border-[#1B1E23]/10 bg-white text-[#5D6169] hover:border-[#1B1E23]/30"
+                        ? "border-[#1B1E23] bg-[#FDF0C4]/70 text-[#1B1E23]"
+                        : "border-[#1B1E23]/10 bg-white text-[#5D6169] hover:border-[#1B1E23]/30"
                         }`}
                     >
                       <div className="text-xs font-bold text-[#1B1E23] line-clamp-1">

@@ -556,7 +556,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Designing for Momentum and Mastery",
         body: [
-          "At CloudLMS, every course blends crisp, bite-sized studio lessons with weekly project checkpoints. Instead of passively absorbing syntax, learners ship tangible artifacts and receive actionable review within 24 hours.",
+          "At EduEncrafters, every course blends crisp, bite-sized studio lessons with weekly project checkpoints. Instead of passively absorbing syntax, learners ship tangible artifacts and receive actionable review within 24 hours.",
           "Small-group accountability turns intimidating topics—like distributed architecture or design systems—into collaborative studio sessions where questions are celebrated.",
         ],
       },
@@ -776,7 +776,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: "Marcus Thorne",
     role: "Head of Product Design",
-    bio: "Shapes CloudLMS's warm editorial interface and teaches product design systems to thousands of rising designers.",
+    bio: "Shapes EduEncrafters's warm editorial interface and teaches product design systems to thousands of rising designers.",
     initials: "MT",
     accentBg: "#FAF0CA",
   },

@@ -14,9 +14,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const course = COURSES.find((c) => c.slug === slug);
-  if (!course) return { title: "Course Not Found — CloudLMS" };
+  if (!course) return { title: "Course Not Found — EduEncrafters" };
   return {
-    title: `${course.title} — CloudLMS`,
+    title: `${course.title} — EduEncrafters`,
     description: course.subtitle,
   };
 }

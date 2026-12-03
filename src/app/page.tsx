@@ -139,7 +139,7 @@ export default function HomePage() {
               >
                 Join with your
                 <br />
-                own online LMS
+                own EduEncrafters
                 <br />
                 Platform
               </motion.h1>
@@ -398,8 +398,8 @@ export default function HomePage() {
                     type="button"
                     onClick={() => setActiveTab(tab)}
                     className={`relative rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${isSelected
-                        ? "text-white"
-                        : "text-[#5D6169] hover:text-[#1B1E23]"
+                      ? "text-white"
+                      : "text-[#5D6169] hover:text-[#1B1E23]"
                       }`}
                   >
                     {isSelected && (
@@ -451,7 +451,7 @@ export default function HomePage() {
                 <div className="overflow-hidden rounded-2xl">
                   <Image
                     src="/images/about-learning.jpg"
-                    alt="Learners collaborating together in an CloudLMS studio cohort"
+                    alt="Learners collaborating together in an EduEncrafters studio cohort"
                     width={960}
                     height={640}
                     className="h-auto w-full object-cover transition-transform duration-700 hover:scale-105"
@@ -483,7 +483,7 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <FadeInUp>
                 <span className="inline-flex items-center rounded-full bg-[#FDF0C4] px-3.5 py-1 text-xs font-bold text-[#1B1E23]">
-                  Why CloudLMS
+                  Why EduEncrafters
                 </span>
                 <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#1B1E23] sm:text-4xl">
                   Built for deep focus and measurable mastery
@@ -499,8 +499,8 @@ export default function HomePage() {
                       type="button"
                       onClick={() => setActivePillar(pillar)}
                       className={`w-full rounded-2xl border p-5 text-left transition-all ${selected
-                          ? "border-[#1B1E23] bg-[#FDF0C4]/55 shadow-sm"
-                          : "border-[#1B1E23]/10 bg-white hover:border-[#1B1E23]/30"
+                        ? "border-[#1B1E23] bg-[#FDF0C4]/55 shadow-sm"
+                        : "border-[#1B1E23]/10 bg-white hover:border-[#1B1E23]/30"
                         }`}
                     >
                       <div className="flex items-center justify-between gap-4">
@@ -558,7 +558,7 @@ export default function HomePage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-[#5D6169]">
               Hear from engineers, designers, and leaders who leveled up their
-              craft inside CloudLMS cohorts.
+              craft inside EduEncrafters cohorts.
             </p>
           </FadeInUp>
 

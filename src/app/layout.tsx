@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CloudLMS — Join with Your Own Online LMS Platform",
+  title: "EduEncrafters — Join with Your Own Online LMS Platform",
   description:
     "Cohort-led online courses in Full-Stack Engineering, Product Design, Applied AI, and Business Strategy with 24/7 mentor support.",
 };

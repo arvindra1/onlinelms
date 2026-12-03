@@ -35,7 +35,7 @@ export default function LoginPage() {
                 Student Portal
               </span>
               <h1 className="mt-4 text-3xl font-extrabold leading-tight text-[#1B1E23]">
-                Welcome back to CloudLMS
+                Welcome back to EduEncrafters
               </h1>
               <p className="mt-3 text-sm leading-relaxed text-[#5D6169]">
                 Pick up right where you left off—resume your interactive studio
@@ -112,7 +112,7 @@ export default function LoginPage() {
                   Sign in to your account
                 </h2>
                 <p className="mt-1.5 text-sm text-[#5D6169]">
-                  New to CloudLMS?{" "}
+                  New to EduEncrafters?{" "}
                   <Link
                     href="/register"
                     className="font-bold text-[#1B1E23] underline underline-offset-4"
@@ -153,7 +153,7 @@ export default function LoginPage() {
                       </label>
                       <button
                         type="button"
-                        onClick={() => setEmail("demo@CloudLMS.edu")}
+                        onClick={() => setEmail("demo@EduEncrafters.edu")}
                         className="text-xs font-semibold text-[#5D6169] hover:text-[#1B1E23]"
                       >
                         Fill demo email

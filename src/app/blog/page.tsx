@@ -51,7 +51,7 @@ export default function BlogPage() {
           >
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/85 px-3.5 py-1 text-xs font-bold text-[#1B1E23]">
               <Sparkles className="h-3.5 w-3.5" />
-              CloudLMS Journal
+              EduEncrafters Journal
             </span>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1B1E23] sm:text-5xl">
               Ideas on Modern Learning &amp; Craft
@@ -138,8 +138,8 @@ export default function BlogPage() {
                   type="button"
                   onClick={() => setSelectedCategory(cat)}
                   className={`relative rounded-full px-4 py-2 text-xs font-semibold transition-colors ${active
-                      ? "text-white"
-                      : "bg-[#FDF0C4]/50 text-[#1B1E23] hover:bg-[#FDF0C4]"
+                    ? "text-white"
+                    : "bg-[#FDF0C4]/50 text-[#1B1E23] hover:bg-[#FDF0C4]"
                     }`}
                 >
                   {active && (

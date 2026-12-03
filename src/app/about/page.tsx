@@ -81,13 +81,13 @@ export default function AboutPage() {
               className="lg:col-span-6"
             >
               <span className="inline-flex items-center rounded-full bg-white/85 px-3.5 py-1 text-xs font-bold text-[#1B1E23]">
-                About CloudLMS
+                About EduEncrafters
               </span>
               <h1 className="mt-4 text-4xl font-extrabold leading-[1.15] tracking-tight text-[#1B1E23] sm:text-5xl">
                 Reimagining online education around real momentum
               </h1>
               <p className="mt-5 text-base leading-relaxed text-[#5D6169]">
-                CloudLMS started with a simple conviction: great online
+                EduEncrafters started with a simple conviction: great online
                 learning should feel like joining a creative studio—warm,
                 collaborative, structured, and deeply practical.
               </p>
@@ -118,7 +118,7 @@ export default function AboutPage() {
                 <div className="overflow-hidden rounded-2xl">
                   <Image
                     src="/images/about-learning.jpg"
-                    alt="CloudLMS instructors and learners collaborating"
+                    alt="EduEncrafters instructors and learners collaborating"
                     width={960}
                     height={640}
                     className="h-auto w-full object-cover"
